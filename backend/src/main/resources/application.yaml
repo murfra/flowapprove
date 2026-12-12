@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: flowapprove
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/flowapprove}
+    username: ${DB_USER:flowapprove}
+    password: ${DB_PASSWORD:flowapprove_dev}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+  flyway:
+    enabled: true
+
+server:
+  port: 8080
